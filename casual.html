@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>カジュアル面談 | 株式会社Saiteki（移行用ドラフト）</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap header-row">
+        <div class="logo-box"><a href="./index.html" style="color: inherit; text-decoration: none">Saiteki</a></div>
+        <nav>
+          <ul>
+            <li><a href="./about.html">私たちについて</a></li>
+            <li><a href="./services.html">事業紹介</a></li>
+            <li><a href="./recruit.html">採用情報</a></li>
+            <li><a href="./company.html">会社概要</a></li>
+            <li><a href="./contact.html">お問い合わせ</a></li>
+            <li><a href="./news.html">ニュース</a></li>
+            <li><a href="./blog.html">ブログ</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap casual-page">
+      <section class="wire-box prose">
+        <h1 class="page-title">カジュアル面談</h1>
+        <p class="lead" style="font-size: 0.95rem">
+          ワイヤーフレーム用の簡易フォームです。送信処理は本番でフォームサービス等に接続してください。
+        </p>
+      </section>
+
+      <section class="wire-box">
+        <form action="#" method="post" class="casual-form">
+          <div class="field">
+            <label for="casual-name">お名前<span class="req">必須</span></label>
+            <input type="text" id="casual-name" name="name" required autocomplete="name" />
+          </div>
+
+          <div class="field">
+            <label for="casual-email">メールアドレス<span class="req">必須</span></label>
+            <input type="email" id="casual-email" name="email" required autocomplete="email" />
+          </div>
+
+          <div class="field">
+            <label for="casual-message">メッセージ</label>
+            <textarea id="casual-message" name="message" rows="5" placeholder="（任意）ご相談内容や希望日時など"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="casual-file">添付ファイル</label>
+            <input type="file" id="casual-file" name="file" />
+            <p class="form-note">※任意（履歴書・職務経歴書など）</p>
+          </div>
+
+          <div class="field">
+            <label>
+              <input type="checkbox" name="privacy" required />
+              個人情報の取扱いに同意します<span class="req">必須</span>
+            </label>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn">確認画面へ（ダミー）</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap site-footer__main">
+        <nav class="site-footer__sitemap" aria-label="フッターサイトマップ">
+          <div class="site-footer__column">
+            <div class="site-footer__group">
+              <p class="site-footer__group-title">企業情報</p>
+              <ul class="site-footer__links">
+                <li><a href="./company.html#company-overview">会社概要</a></li>
+                <li><a href="./company.html#company-intro">会社紹介</a></li>
+                <li><a href="./company.html#financial">業績・財務情報</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__group">
+              <p class="site-footer__group-title">私たちについて</p>
+              <ul class="site-footer__links">
+                <li><a href="./about.html">私たちについて</a></li>
+                <li><a href="./about.html#culture">制度・働き方</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="site-footer__column">
+            <div class="site-footer__group">
+              <p class="site-footer__group-title">事業紹介</p>
+              <ul class="site-footer__links">
+                <li><a href="./services.html">事業紹介トップ</a></li>
+                <li><a href="./services.html#service-ses">SES事業</a></li>
+                <li><a href="./services.html#service-saas">SES特化営業支援ツール</a></li>
+                <li><a href="./services.html#service-ai">AI駆動型受託開発</a></li>
+                <li><a href="./services.html#service-ma">M&amp;A事業（展開予定）</a></li>
+              </ul>
+            </div>
+            <div class="site-footer__group">
+              <p class="site-footer__group-title">採用情報</p>
+              <ul class="site-footer__links">
+                <li><a href="./recruit.html">採用情報トップ</a></li>
+                <li><a href="./recruit.html#requirements">募集要項</a></li>
+                <li><a href="./recruit.html#disability">障がい者採用</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="site-footer__column">
+            <ul class="site-footer__links site-footer__links--standalone">
+              <li class="site-footer__standalone-item"><a href="./news.html">ニュース</a></li>
+              <li class="site-footer__standalone-item"><a href="./blog.html">ブログ</a></li>
+              <li class="site-footer__standalone-item"><a href="./contact.html">お問い合わせ</a></li>
+              <li class="site-footer__standalone-item"><a href="./casual.html">カジュアル面談</a></li>
+              <li class="site-footer__standalone-item"><a href="https://x.com/" target="_blank" rel="noopener noreferrer">X</a></li>
+              <li class="site-footer__standalone-item"><a href="https://www.notion.so/" target="_blank" rel="noopener noreferrer">Notion</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="site-footer__bottom">
+        <div class="wrap site-footer__bottom-bar">
+          <p class="site-footer__copy">© 2024 株式会社Saiteki</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
